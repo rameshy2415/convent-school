@@ -1,0 +1,73 @@
+<svg width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Sky -->
+  <rect width="800" height="400" fill="#87CEEB"/>
+
+  <!-- Sun -->
+  <circle cx="100" cy="80" r="40" fill="#FFD93D"/>
+  <g stroke="#FFD93D" stroke-width="5">
+    <line x1="100" y1="20" x2="100" y2="0"/>
+    <line x1="100" y1="160" x2="100" y2="140"/>
+    <line x1="40" y1="80" x2="20" y2="80"/>
+    <line x1="180" y1="80" x2="160" y2="80"/>
+    <line x1="60" y1="40" x2="45" y2="25"/>
+    <line x1="140" y1="40" x2="155" y2="25"/>
+    <line x1="60" y1="120" x2="45" y2="135"/>
+    <line x1="140" y1="120" x2="155" y2="135"/>
+  </g>
+
+  <!-- Clouds -->
+  <g fill="white">
+    <ellipse cx="250" cy="80" rx="30" ry="20"/>
+    <ellipse cx="280" cy="80" rx="40" ry="25"/>
+    <ellipse cx="320" cy="80" rx="30" ry="20"/>
+
+    <ellipse cx="600" cy="60" rx="30" ry="20"/>
+    <ellipse cx="630" cy="60" rx="40" ry="25"/>
+    <ellipse cx="670" cy="60" rx="30" ry="20"/>
+  </g>
+
+  <!-- Grass -->
+  <rect y="280" width="800" height="120" fill="#6BCB77"/>
+
+  <!-- School Building -->
+  <rect x="300" y="150" width="200" height="130" fill="#FF6B6B" rx="15"/>
+
+  <!-- Roof -->
+  <polygon points="280,150 400,80 520,150" fill="#4D96FF"/>
+
+  <!-- Door -->
+  <rect x="380" y="210" width="40" height="70" fill="#6A4C93" rx="8"/>
+
+  <!-- Windows -->
+  <rect x="320" y="180" width="35" height="35" fill="#FFD93D" rx="5"/>
+  <rect x="370" y="180" width="35" height="35" fill="#FFD93D" rx="5"/>
+  <rect x="420" y="180" width="35" height="35" fill="#FFD93D" rx="5"/>
+  <rect x="470" y="180" width="35" height="35" fill="#FFD93D" rx="5"/>
+
+  <!-- Flag -->
+  <line x1="400" y1="80" x2="400" y2="40" stroke="#333" stroke-width="4"/>
+  <rect x="400" y="40" width="50" height="25" fill="#FFD93D"/>
+
+  <!-- Tree Left -->
+  <rect x="150" y="230" width="20" height="50" fill="#8B5A2B"/>
+  <circle cx="160" cy="210" r="30" fill="#00C897"/>
+
+  <!-- Tree Right -->
+  <rect x="600" y="230" width="20" height="50" fill="#8B5A2B"/>
+  <circle cx="610" cy="210" r="30" fill="#00C897"/>
+
+  <!-- Flowers -->
+  <circle cx="200" cy="300" r="5" fill="#FF6B6B"/>
+  <circle cx="220" cy="320" r="5" fill="#FFD93D"/>
+  <circle cx="240" cy="300" r="5" fill="#4D96FF"/>
+  <circle cx="560" cy="310" r="5" fill="#FF6B6B"/>
+  <circle cx="580" cy="330" r="5" fill="#FFD93D"/>
+  <circle cx="600" cy="310" r="5" fill="#4D96FF"/>
+
+  <!-- Text -->
+  <text x="400" y="350" font-family="Comic Sans MS, Arial, sans-serif" font-size="40" fill="#ffffff" text-anchor="middle">
+    Convent School
+  </text>
+
+</svg>
